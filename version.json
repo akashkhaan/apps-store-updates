@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "versionCode": 102,
+  "versionName": "1.0.2",
+  "commit": "4c69b996e6c286f19e6ea095dd8841653d72916f",
+  "date": "2026-12-08T01:59:55.886Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/apps-store-updates/main/apk/apps-store-102.apk",
+  "apkSize": 3500694,
+  "sha256": "047f4c5049c25ba3c7ad5a82a52134e1759e2ef53754ba0bf2e3b002e429dbc7",
+  "notes": [
+    "Fix Android SDK setup to use supported build packages",
+    "Add signed Downloader Android APK with private-source-safe in-app updates",
+    "Add PixelGram Downloader source files",
+    "Initialize PixelGram Downloader repository"
+  ],
+  "history": [
+    {
+      "versionCode": 102,
+      "versionName": "1.0.2",
+      "commit": "4c69b996e6c286f19e6ea095dd8841653d72916f",
+      "date": "2026-12-08T01:59:55.886Z",
+      "notes": [
+        "Fix Android SDK setup to use supported build packages",
+        "Add signed Downloader Android APK with private-source-safe in-app updates",
+        "Add PixelGram Downloader source files",
+        "Initialize PixelGram Downloader repository"
+      ]
+    }
+  ]
+}
