@@ -1,19 +1,25 @@
 {
   "schema": 1,
-  "versionCode": 102,
-  "versionName": "1.0.2",
-  "commit": "4c69b996e6c286f19e6ea095dd8841653d72916f",
-  "date": "2026-12-08T01:59:55.886Z",
-  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/apps-store-updates/main/apk/apps-store-102.apk",
-  "apkSize": 3500694,
-  "sha256": "047f4c5049c25ba3c7ad5a82a52134e1759e2ef53754ba0bf2e3b002e429dbc7",
+  "versionCode": 103,
+  "versionName": "1.0.3",
+  "commit": "3bae3ba04ba7d285d00e4be5b8805c701dd2ab39",
+  "date": "2026-12-08T02:02:27.054Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/apps-store-updates/main/apk/apps-store-103.apk",
+  "apkSize": 3500996,
+  "sha256": "1b8738d6c03b2d879f5160a173b74ca0180dfb677b864d291c490567b7699113",
   "notes": [
-    "Fix Android SDK setup to use supported build packages",
-    "Add signed Downloader Android APK with private-source-safe in-app updates",
-    "Add PixelGram Downloader source files",
-    "Initialize PixelGram Downloader repository"
+    "Keep app update control separate from website content"
   ],
   "history": [
+    {
+      "versionCode": 103,
+      "versionName": "1.0.3",
+      "commit": "3bae3ba04ba7d285d00e4be5b8805c701dd2ab39",
+      "date": "2026-12-08T02:02:27.054Z",
+      "notes": [
+        "Keep app update control separate from website content"
+      ]
+    },
     {
       "versionCode": 102,
       "versionName": "1.0.2",
